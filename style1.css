@@ -1,0 +1,101 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+
+.resume-container {
+    display: flex;
+    width: 900px;
+    background-color: white;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+.left-section {
+    width: 35%;
+    background-color: #c86b4a; /* peach/orange tone */
+    color: white;
+    padding: 40px 30px;
+    text-align: center;
+}
+
+.left-section .profile-pic img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+.left-section h2 {
+    margin-top: 20px;
+    letter-spacing: 2px;
+    font-size: 20px;
+}
+
+.left-section p {
+    margin-top: 10px;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.left-section a {
+    color: white;
+    text-decoration: none;
+}
+
+.right-section {
+    width: 65%;
+    padding: 40px;
+}
+
+.right-section h1 {
+    font-size: 30px;
+    color: #000;
+}
+
+.right-section h3 {
+    letter-spacing: 3px;
+    font-weight: 500;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.section {
+    margin-bottom: 30px;
+}
+
+.section h2 {
+    background-color: #f4d8a8; /* beige header band */
+    display: inline-block;
+    padding: 6px 20px;
+    font-size: 18px;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+}
+
+.section p, .section li {
+    margin: 8px 0;
+    font-size: 15px;
+    color: #333;
+    line-height: 1.5;
+}
+
+.section ul {
+    list-style-type: none;
+}
+
+.section li::before {
+    content: "~ ";
+    color: #000;
+    font-weight: bold;
+}
